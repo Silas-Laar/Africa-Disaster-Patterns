@@ -1,4 +1,61 @@
-# Global-Disaster-Patterns
-This study examined the spatial and temporal distribution of six major disaster types recorded in the GDACS database from 2000 to 2025. The analysis identified substantial geographic concentration in disaster occurrence, with Indonesia, Japan, the United States, Papua New Guinea, Chile, and Greece among the countries and territories reporting the highest numbers of recorded events. Disaster occurrence also varied considerably over time, with annual events increasing sharply after 2002, remaining relatively high through much of the 2000s and 2010s, and declining in the most recent years.
+# Patterns of Humanitarian Impact Across Natural Disaster Types in Africa (2000–2021)
 
-The composition of disaster events changed markedly across the study period. Earthquakes constituted the dominant share of recorded events during much of the 2003 to 2018 period, while forest fires became increasingly prominent after 2019 and accounted for a substantial proportion of events in the early 2020s. These spatial and temporal patterns demonstrate that disaster burden is not uniformly distributed and that different geographic areas experience distinct and evolving hazard profiles, highlighting the importance of context specific preparedness, risk assessment, and coordinated humanitarian response planning.
+Research Focus
+
+This project examines the geographical distribution and humanitarian consequences of natural disasters across African countries, with particular attention to disaster-related mortality and affected populations.
+
+Research Objectives
+
+Examine the geographical and temporal distribution of natural disasters across African countries.
+
+Identify disaster types associated with the highest reported mortality and affected populations.
+
+Compare humanitarian impacts across African countries and regions.
+
+Identify countries experiencing repeated high-impact disasters.
+
+Generate evidence-based insights to support humanitarian preparedness and disaster needs assessment.
+
+Dataset
+
+Source: EM-DAT Natural Disaster Database.
+
+Study Period: 2000–2021.
+
+Geographical Coverage: 56 African countries and areas.
+
+Observations: 1,917 country-level disaster records.
+
+Variables: Disaster type, country, region, start year, deaths, injuries, affected populations and other disaster-impact indicators.
+
+Analytical Methods
+
+Exploratory Data Analysis (EDA).
+
+Data cleaning and missing-value assessment.
+
+Descriptive and comparative statistical analysis.
+
+Temporal and geographical distribution analysis.
+
+Mortality and affected-population analysis.
+
+Country-level humanitarian impact assessment.
+
+Log-transformed regression models with event-clustered standard errors.
+
+Data visualization.
+
+Key Findings
+
+137,099 reported deaths were recorded across the available mortality observations, with epidemics accounting for the highest reported mortality among disaster types.
+
+Somalia recorded the highest cumulative reported disaster-related mortality among African countries.
+
+371,749,101 reported affected-person records were recorded across the available affected-population observations, with droughts accounting for the largest reported affected population.
+
+Ethiopia recorded the highest cumulative reported affected population.
+
+Mortality reporting coverage was 72.20%, while affected-population reporting coverage was 90.09%.
+
+The 90th-percentile thresholds for reported mortality and affected populations were 132 deaths and 322,022 affected people, respectively.
